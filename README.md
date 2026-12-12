@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Rishiprasad Raut  
-### MERN Stack Developer | React | Node.js | MongoDB
+### Full Stack Developer | React | Node.js | MongoDB
 
 I build full-stack web applications using **React, Node.js, Express, and MongoDB**.
 
@@ -9,7 +9,7 @@ I focus on:
 - Scalable backend architecture
 - Writing readable, maintainable code
 
-I am actively looking for **MERN Stack Developer opportunities** where I can contribute, learn fast, and grow with the team.
+I am actively looking for **Full Stack Developer opportunities** where I can contribute, learn fast, and grow with the team.
 
 ---
 ## 💻 Tech Stack
